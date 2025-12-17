@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Balance - Student Life OS</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon"></div>
+                    <span data-translate="brandName">Student Life OS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarDashboard">Dashboard</span>
+                </a>
+                <a href="study-planner.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarStudy">Study Planning</span>
+                </a>
+                <a href="life-balance.html" class="nav-item active">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarBalance">Life Balance</span>
+                </a>
+                <a href="development.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarDevelopment">Development</span>
+                </a>
+                <a href="profile.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarProfile">Profile</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="index.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarHome">Back to Home</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div class="header-content">
+                    <div class="header-left">
+                        <button class="sidebar-toggle-btn" onclick="toggleSidebar()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="3" y1="12" x2="21" y2="12"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <line x1="3" y1="18" x2="21" y2="18"/>
+                            </svg>
+                        </button>
+                        <div>
+                            <h1 class="dashboard-title" data-translate="lifeBalanceTitle">Life Balance Tracker</h1>
+                            <p class="dashboard-subtitle" data-translate="lifeBalanceSubtitle">Monitor study, sleep, and physical activity</p>
+                        </div>
+                    </div>
+                    <div class="nav-controls">
+                        <button class="control-btn" onclick="toggleTheme()">
+                            <svg id="sunIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="5"/>
+                                <line x1="12" y1="1" x2="12" y2="3"/>
+                                <line x1="12" y1="21" x2="12" y2="23"/>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                                <line x1="1" y1="12" x2="3" y2="12"/>
+                                <line x1="21" y1="12" x2="23" y2="12"/>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                            </svg>
+                            <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </button>
+                        <button class="control-btn" onclick="toggleLanguage()">
+                            <span id="langText">EN</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="balance-grid">
+                <div class="widget widget-full">
+                    <div class="widget-header">
+                        <h3 data-translate="balanceOverview">Weekly Balance Overview</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="balance-summary">
+                            <div class="balance-item">
+                                <div class="balance-label" data-translate="studyTime">Study</div>
+                                <div class="balance-value" id="studyPercent">75%</div>
+                                <div class="balance-bar">
+                                    <div class="balance-bar-fill" id="studyBar" style="width: 75%; background: var(--primary);"></div>
+                                </div>
+                                <span class="balance-status good" id="studyStatus" data-translate="balanced">Balanced</span>
+                            </div>
+                            <div class="balance-item">
+                                <div class="balance-label" data-translate="sleepQuality">Sleep</div>
+                                <div class="balance-value" id="sleepPercent">80%</div>
+                                <div class="balance-bar">
+                                    <div class="balance-bar-fill" id="sleepBar" style="width: 80%; background: var(--info);"></div>
+                                </div>
+                                <span class="balance-status good" id="sleepStatus" data-translate="good">Good</span>
+                            </div>
+                            <div class="balance-item">
+                                <div class="balance-label" data-translate="physical">Physical</div>
+                                <div class="balance-value" id="activityPercent">60%</div>
+                                <div class="balance-bar">
+                                    <div class="balance-bar-fill" id="activityBar" style="width: 60%; background: var(--success);"></div>
+                                </div>
+                                <span class="balance-status warning" id="activityStatus" data-translate="needsWork">Needs work</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <h3 data-translate="sleepTracker">Sleep Tracker</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="form-group">
+                            <label data-translate="hoursSlept">Hours Slept</label>
+                            <input type="number" id="sleepHours" class="form-input" min="0" max="12" step="0.5" value="7">
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="sleepQuality">Sleep Quality</label>
+                            <select id="sleepQuality" class="form-input">
+                                <option value="excellent" data-translate="qualityExcellent">Excellent</option>
+                                <option value="good" data-translate="qualityGood">Good</option>
+                                <option value="fair" data-translate="qualityFair">Fair</option>
+                                <option value="poor" data-translate="qualityPoor">Poor</option>
+                            </select>
+                        </div>
+                        <button class="btn-block" onclick="logSleep()">
+                            <span data-translate="btnLogSleep">Log Sleep</span>
+                        </button>
+                        <div class="sleep-history" id="sleepHistory"></div>
+                    </div>
+                </div>
+
+                <div class="widget">
+                    <div class="widget-header">
+                        <h3 data-translate="activityLogger">Physical Activity</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div class="form-group">
+                            <label data-translate="activityType">Activity Type</label>
+                            <select id="activityType" class="form-input">
+                                <option value="walk" data-translate="activityWalk">Walking</option>
+                                <option value="run" data-translate="activityRun">Running</option>
+                                <option value="gym" data-translate="activityGym">Gym</option>
+                                <option value="sport" data-translate="activitySport">Sports</option>
+                                <option value="yoga" data-translate="activityYoga">Yoga</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="duration">Duration (minutes)</label>
+                            <input type="number" id="activityDuration" class="form-input" min="5" max="300" value="30">
+                        </div>
+                        <button class="btn-block" onclick="logActivity()">
+                            <span data-translate="btnLogActivity">Log Activity</span>
+                        </button>
+                        <div class="activity-history" id="activityHistory"></div>
+                    </div>
+                </div>
+
+                <div class="widget widget-full">
+                    <div class="widget-header">
+                        <h3 data-translate="wellnessInsights">Wellness Insights</h3>
+                    </div>
+                    <div class="widget-content">
+                        <div id="wellnessMessages" class="wellness-messages"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="scripts/translations.js"></script>
+    <script src="scripts/life-balance.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

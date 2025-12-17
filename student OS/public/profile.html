@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Student Life OS</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon"></div>
+                    <span data-translate="brandName">Student Life OS</span>
+                </a>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                            <polyline points="9 22 9 12 15 12 15 22"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarDashboard">Dashboard</span>
+                </a>
+                <a href="study-planner.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarStudy">Study Planning</span>
+                </a>
+                <a href="life-balance.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarBalance">Life Balance</span>
+                </a>
+                <a href="development.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarDevelopment">Development</span>
+                </a>
+                <a href="profile.html" class="nav-item active">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarProfile">Profile</span>
+                </a>
+                <div class="nav-divider"></div>
+                <a href="index.html" class="nav-item">
+                    <span class="nav-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </span>
+                    <span data-translate="sidebarHome">Back to Home</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div class="header-content">
+                    <div class="header-left">
+                        <button class="sidebar-toggle-btn" onclick="toggleSidebar()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="3" y1="12" x2="21" y2="12"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <line x1="3" y1="18" x2="21" y2="18"/>
+                            </svg>
+                        </button>
+                        <div>
+                            <h1 class="dashboard-title" data-translate="profileTitle">Student Profile</h1>
+                            <p class="dashboard-subtitle" data-translate="profileSubtitle">Your personalized learning state</p>
+                        </div>
+                    </div>
+                    <div class="nav-controls">
+                        <button class="control-btn" onclick="toggleTheme()">
+                            <svg id="sunIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="5"/>
+                                <line x1="12" y1="1" x2="12" y2="3"/>
+                                <line x1="12" y1="21" x2="12" y2="23"/>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                                <line x1="1" y1="12" x2="3" y2="12"/>
+                                <line x1="21" y1="12" x2="23" y2="12"/>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                            </svg>
+                            <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                            </svg>
+                        </button>
+                        <button class="control-btn" onclick="toggleLanguage()">
+                            <span id="langText">EN</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="profile-grid">
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="LearningStage">Learning Stage</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="form-group">
+                            <label data-translate="currentStage">Current Stage</label>
+                            <select id="LearningStage" class="form-input" onchange="saveProfile()">
+                                <option value="high-school" data-translate="stageHighSchool">High School</option>
+                                <option value="university" data-translate="stageUniversity">University</option>
+                                <option value="graduate" data-translate="stageGraduate">Graduate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-translate="yearLevel">Year/Level</label>
+                            <select id="yearLevel" class="form-input" onchange="saveProfile()">
+                                <option value="1">Year 1</option>
+                                <option value="2">Year 2</option>
+                                <option value="3">Year 3</option>
+                                <option value="4">Year 4</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="weeklyCapacity">Weekly Capacity</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: var(--spacing-sm);" data-translate="capacityDesc">How much can you realistically study each week?</p>
+                        <div class="capacity-selector">
+                            <div class="capacity-option" data-value="low" onclick="setCapacity('low')">
+                                <div style="font-weight: 600; font-size: 0.875rem;" data-translate="capacityLow">Low</div>
+                                <div style="font-size: 0.6875rem; color: var(--text-muted);">10-15 hrs</div>
+                            </div>
+                            <div class="capacity-option active" data-value="medium" onclick="setCapacity('medium')">
+                                <div style="font-weight: 600; font-size: 0.875rem;" data-translate="capacityMedium">Medium</div>
+                                <div style="font-size: 0.6875rem; color: var(--text-muted);">20-30 hrs</div>
+                            </div>
+                            <div class="capacity-option" data-value="high" onclick="setCapacity('high')">
+                                <div style="font-weight: 600; font-size: 0.875rem;" data-translate="capacityHigh">High</div>
+                                <div style="font-size: 0.6875rem; color: var(--text-muted);">35+ hrs</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="focusAreas">Focus Areas</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <p style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: var(--spacing-sm);" data-translate="focusDesc">What are you focusing on this period?</p>
+                        <div class="focus-tags" id="focusTags">
+                            <span class="focus-tag active" data-value="study" onclick="toggleFocusTag(this)">Study</span>
+                            <span class="focus-tag" data-value="skills" onclick="toggleFocusTag(this)">Skills</span>
+                            <span class="focus-tag" data-value="habits" onclick="toggleFocusTag(this)">Habits</span>
+                            <span class="focus-tag" data-value="fitness" onclick="toggleFocusTag(this)">Fitness</span>
+                            <span class="focus-tag" data-value="social" onclick="toggleFocusTag(this)">Social</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="yourStrengths">Your Strengths</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="strength-weakness-list" id="strengthsList">
+                            <div class="strength-item" data-translate="strengthAnalytical">Analytical thinking</div>
+                            <div class="strength-item" data-translate="strengthConsistent">Consistent effort</div>
+                            <div class="strength-item" data-translate="strengthTimeManagement">Time management</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="areasToImprove">Areas to Improve</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="strength-weakness-list" id="weaknessesList">
+                            <div class="weakness-item" data-translate="weakPhysical">Physical activity</div>
+                            <div class="weakness-item" data-translate="weakSleep">Sleep consistency</div>
+                            <div class="weakness-item" data-translate="weakLanguage">Language skills</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <div class="profile-card-header">
+                        <h3 data-translate="profileStats">Profile Stats</h3>
+                    </div>
+                    <div class="profile-card-body">
+                        <div class="profile-field">
+                            <label data-translate="memberSince">Member Since</label>
+                            <div class="profile-field-value" id="memberSince">Jan 2025</div>
+                        </div>
+                        <div class="profile-field">
+                            <label data-translate="totalStudyTime">Total Study Time</label>
+                            <div class="profile-field-value" id="totalStudyTime">142 hours</div>
+                        </div>
+                        <div class="profile-field">
+                            <label data-translate="tasksCompleted">Tasks Completed</label>
+                            <div class="profile-field-value" id="tasksCompleted">284</div>
+                        </div>
+                        <div class="profile-field">
+                            <label data-translate="currentStreak">Current Streak</label>
+                            <div class="profile-field-value" id="currentStreak">14 days</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="scripts/translations.js"></script>
+    <script src="scripts/profile.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

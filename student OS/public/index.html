@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Chance | Student OS</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon"></div>
+                    <span data-translate="brandName">Second Chance | Student OS</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="index.html" data-translate="navHome">Home</a>
+                    <a href="dashboard.html" data-translate="navDashboard">Dashboard</a>
+                </div>
+
+                <div class="nav-controls">
+                    <button class="control-btn" id="themeToggle" onclick="toggleTheme()" title="Toggle theme">
+                        <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/>
+                            <line x1="12" y1="1" x2="12" y2="3"/>
+                            <line x1="12" y1="21" x2="12" y2="23"/>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                            <line x1="1" y1="12" x2="3" y2="12"/>
+                            <line x1="21" y1="12" x2="23" y2="12"/>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                        <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                    
+                    <button class="control-btn" id="langToggle" onclick="toggleLanguage()">
+                        <span id="langText">EN</span>
+                    </button>
+
+                    <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <line x1="3" y1="18" x2="21" y2="18"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html" data-translate="navHome">Home</a>
+        <a href="dashboard.html" data-translate="navDashboard">Dashboard</a>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-translate="heroTitle">Your Complete Operating System for Student Life</span>
+                </h1>
+                <p class="hero-subtitle" data-translate="heroSubtitle">
+                    Organize your study time, track progress, and maintain balance. One clear system for your  success.
+                </p>
+                <a href="dashboard.html" class="btn-hero" data-translate="ctaStart">
+                    Start Now
+                </a>
+                <a href="https://www.instagram.com/yh7.116/" class="btn-hero" data-translate="ctaSecond">
+                    know the Programmer
+                </a>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label" data-translate="statSystems">Integrated Systems</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label" data-translate="statFree">Free Forever</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label" data-translate="statAccess">Access</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="problemTitle">Why Traditional Planners Fall Short</h2>
+            <div class="comparison-grid">
+                <div class="comparison-card old-way">
+                    <div class="card-label">Before</div>
+                    <h3 data-translate="oldWayTitle">Traditional Planners</h3>
+                    <ul>
+                        <li data-translate="oldWay1">Multiple disconnected apps</li>
+                        <li data-translate="oldWay2">No connection between study and life</li>
+                        <li data-translate="oldWay3">Generic advice that doesn't help</li>
+                        <li data-translate="oldWay4">One-size-fits-all approach</li>
+                        <li data-translate="oldWay5">No real progress tracking</li>
+                    </ul>
+                </div>
+                <div class="comparison-card new-way">
+                    <div class="card-label">After</div>
+                    <h3 data-translate="newWayTitle">Second Chance | Student OS</h3>
+                    <ul>
+                        <li data-translate="newWay1">One unified system</li>
+                        <li data-translate="newWay2">Smart connections between all aspects</li>
+                        <li data-translate="newWay3">Data-driven insights</li>
+                        <li data-translate="newWay4">Adapts to your energy and schedule</li>
+                        <li data-translate="newWay5">Real progress tracking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="featuresTitle">Four Systems. One Platform.</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="feature1Title">Study Planning</h3>
+                    <p data-translate="feature1Desc">Smart study plans based on your time, energy, and deadlines. Includes Pomodoro technique and spaced repetition support.</p>
+                    <div class="feature-tags">
+                        <span class="tag">Pomodoro</span>
+                        <span class="tag">Spaced Repetition</span>
+                        <span class="tag">Time Blocking</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="feature2Title">Life Balance</h3>
+                    <p data-translate="feature2Desc">Monitor study time, sleep quality, and physical activity. Get insights when balance needs attention.</p>
+                    <div class="feature-tags">
+                        <span class="tag">Sleep Quality</span>
+                        <span class="tag">Energy Monitor</span>
+                        <span class="tag">Balance Tracking</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="20" x2="18" y2="10"/>
+                            <line x1="12" y1="20" x2="12" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="14"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="feature3Title">Progress Dashboard</h3>
+                    <p data-translate="feature3Desc">Visual analytics of your learning progress, skill development, and consistency tracking over time.</p>
+                    <div class="feature-tags">
+                        <span class="tag">GPA Tracking</span>
+                        <span class="tag">Skill Growth</span>
+                        <span class="tag">Consistency</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="feature4Title">Task Management</h3>
+                    <p data-translate="feature4Desc">Auto-prioritized tasks, focus modes, and smart time blocking that adapts to your schedule.</p>
+                    <div class="feature-tags">
+                        <span class="tag">Auto-Priority</span>
+                        <span class="tag">Focus Mode</span>
+                        <span class="tag">Deadlines</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="ctaTitle">Ready to Get Organized?</h2>
+                <p data-translate="ctaDesc">Start using Second Chance | Student OS today.</p>
+                <a href="dashboard.html" class="btn-hero" data-translate="ctaButton">Open Your Dashboard</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-translate="footerText">2025 Second Chance | Student OS. Programmed by <a href='https://www.instagram.com/yh7.116/'>ye7ya</a></p>
+        </div>
+    </footer>
+
+    <script src="scripts/translations.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
